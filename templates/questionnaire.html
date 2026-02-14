@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily Routine</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="center-screen">
+
+<div class="card">
+
+    <h2>Daily Routine</h2>
+    <p class="desc">
+        Tell us your usual timings so we can schedule your reminders.
+    </p>
+
+    <form method="post" class="routine-form">
+
+        <label>Wake up</label>
+        <input type="time" name="wake" required>
+
+        <label>Breakfast</label>
+        <input type="time" name="breakfast" required>
+
+        <label>Lunch</label>
+        <input type="time" name="lunch" required>
+
+        <label>Dinner</label>
+        <input type="time" name="dinner" required>
+
+        <label>Sleep</label>
+        <input type="time" name="sleep" required>
+
+        <button class="continue-btn" type="submit">
+            Done ✓
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

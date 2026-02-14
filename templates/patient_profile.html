@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create Patient Profile</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="center-screen">
+
+<div class="card">
+
+    <div class="logo">👤</div>
+
+    <h2>Create Patient Profile</h2>
+
+    <p class="desc">
+        Please enter your details to start managing your medications
+        and connecting with pharmacies.
+    </p>
+
+    <!-- FORM -->
+    <form method="POST" action="/patient_profile">
+
+        <label for="name">FULL NAME</label>
+        <input 
+            type="text" 
+            id="name"
+            name="name" 
+            placeholder="e.g. John Doe" 
+            required 
+            autocomplete="name"
+        >
+
+        <label for="phone">PHONE NUMBER</label>
+        <input 
+            type="tel" 
+            id="phone"
+            name="phone" 
+            placeholder="+1 555 000 0000" 
+            required 
+            pattern="[0-9+\-\s]+" 
+            autocomplete="tel"
+        >
+
+        <div class="info-box">
+            🔒 Your data is secure and encrypted.
+        </div>
+
+        <button class="continue-btn" type="submit">
+            Continue →
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

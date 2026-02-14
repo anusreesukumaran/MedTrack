@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pharmacy Registration</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="center-screen">
+<div class="card">
+
+    <p class="step-text">STEP 1 OF 2</p>
+    <h2>Pharmacy Registration</h2>
+
+    <h3 class="title">Register Your Pharmacy</h3>
+    <p class="desc">
+        Enter your pharmacy details to start managing medicine tracking
+        and patient orders in our healthcare network.
+    </p>
+
+    <form method="post">
+
+        <label>PHARMACY NAME</label>
+        <input type="text" name="name" placeholder="e.g. City Wellness Pharma" required>
+
+        <label>PHARMACY ADDRESS</label>
+        <input type="text" name="address" placeholder="Street address, City, State, ZIP" required>
+
+        <label>CONTACT NUMBER</label>
+        <input type="text" name="phone" placeholder="+91 XXXXX XXXXX" required>
+
+        <div class="info-box">
+            This information will be visible to patients searching
+            for your pharmacy in their local area.
+        </div>
+
+        <button class="continue-btn" type="submit">
+            Continue →
+        </button>
+
+    </form>
+</div>
+
+</body>
+</html>
+

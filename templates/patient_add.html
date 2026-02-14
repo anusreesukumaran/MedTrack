@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Patient</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="center-screen">
+
+<div class="card">
+
+    <p class="step-text">STEP 2 OF 2</p>
+
+    <h2>Add Patient Details</h2>
+
+    <p class="desc">
+        Please enter the details of the person receiving the medication
+        to ensure accurate tracking.
+    </p>
+
+    <form method="post">
+
+        <label>FULL NAME</label>
+        <input type="text" name="name" placeholder="e.g. Sarah Jenkins" required>
+
+        <label>PHONE NUMBER</label>
+        <input type="text" name="phone" placeholder="+1 (555) 000-0000" required>
+
+        <div class="info-box">
+            We use this information to send medication reminders and
+            update the patient on their prescription status.
+        </div>
+
+        <button class="continue-btn" type="submit">
+            Continue →
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

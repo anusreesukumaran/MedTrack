@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Role Selection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="center-screen">
+
+    <div class="card">
+        <div class="logo">
+            ➕
+        </div>
+
+        <h1 class="app-name">MedTrack</h1>
+        <p class="subtitle">CHOOSE YOUR ROLE</p>
+
+        <!-- Patient -->
+        <form action="/patient_profile" method="get">
+            <button class="role-card">
+                <div class="icon">👤</div>
+                <div class="text">
+                    <h3>Patient</h3>
+                    <p>Track prescriptions & health</p>
+                </div>
+            </button>
+        </form>
+
+        <!-- Pharmacy -->
+        <form action="/pharmacy" method="get">
+            <button class="role-card">
+                <div class="icon">💊</div>
+                <div class="text">
+                    <h3>Pharmacy</h3>
+                    <p>Manage orders & patients</p>
+                </div>
+            </button>
+        </form>
+
+        <button class="continue-btn">Continue</button>
+
+        <p class="login-text">
+            Already have an account? <a href="/login">Log In</a>
+        </p>
+    </div>
+
+</body>
+</html>
